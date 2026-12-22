@@ -5,3 +5,5 @@ GET        /hello-world             uk.gov.hmrc.payeexpensesandbenefitsstub.cont
 POST       /client-list/status                                         uk.gov.hmrc.payeexpensesandbenefitsstub.controllers.ClientListController.clientListStatus
 POST       /clients/all                                                uk.gov.hmrc.payeexpensesandbenefitsstub.controllers.ClientListController.allClients
 GET        /clientlistexchange/:service/:credentialId/agent/clientlist uk.gov.hmrc.payeexpensesandbenefitsstub.controllers.ClientListController.startClientListDownload(service: String, credentialId: String)
+
+POST    /set-notice-options    uk.gov.hmrc.payeexpensesandbenefitsstub.controllers.NoticeOptionsController.setNoticeOptions
