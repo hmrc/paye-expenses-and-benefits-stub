@@ -72,6 +72,7 @@ var userProfiles = [
     { divider: "Stub Data" },
     // Different references so we can build up different stub responses
     { description: "Agent - agent reference AB9999",         affinityGroup: "Agent",        agentCode: "AGENTCODE1", email: "agent@example.com", landing: "AG1",  expect: "AG1",  enrolments: [enrol("AGENT", ACTIVATED, ["AB9999"])] },
+    { description: "Agent - Notice options error test",      affinityGroup: "Agent",        agentCode: "AGENTCODE1", email: "agent@example.com", landing: "AG1",  expect: "AG1",  enrolments: [enrol("AGENT", ACTIVATED, ["AB9998"])] },
     { description: "Organisation - EmpRef 456/CD12345",      affinityGroup: "Organisation", agentCode: "",           email: "org@example.com",   landing: "ORG1", expect: "ORG1", enrolments: [enrol("ORG", ACTIVATED, ["456", "CD12345"])] },
 
     { divider: "Client List" },
